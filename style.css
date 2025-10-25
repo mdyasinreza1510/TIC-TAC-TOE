@@ -1,0 +1,174 @@
+*{
+    margin :0;
+    padding: 0;
+
+}
+body{
+    background-color: #211832;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+h1{
+    color: #CBCBCB;
+   
+}
+.container{
+    height : 70vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap; /* agar jgha nahi hai div me to next me item chle jayenge */
+   
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin
+    ;
+}
+.box{
+    background-color: #5C3E94;
+    height:18vmin ;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow:0 0 1rem  rgba(0,0,0,0.2) ;
+    font-size: 7vmin;
+    font-weight: bolder;
+    color: #EEEEEE;
+}
+#reset_btn{
+   padding: .5rem;
+   border-radius: .5rem;
+   border: none;
+   font-weight: bold;
+   background-color: #5C3E94;
+   color:#CBCBCB;
+}
+#rst-btn{ /*newgane*/
+   padding: .5rem;
+   width:150px;
+   border-radius: .5rem;
+   border: none;
+   font-weight: bold;
+   background-color: #5C3E94;
+   color: #CBCBCB;
+   margin-top: 20px;
+}
+.msg-cont{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 30px;
+    background-color: #CBCBCB;
+    width:550px;
+    height: 60px;
+    padding: 20px;
+    position: absolute;
+
+   
+}
+#msg{
+    font-size: 2rem;
+}
+.hide{
+    display: none;
+}
+@media (max-width: 600px) {
+    *{
+    margin :0;
+    padding: 0;
+
+}
+body{
+    background-color: #211832;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+h1{
+    color: #CBCBCB;
+    font-size: 25px;
+}
+.container{
+    height : 70vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap; /* agar jgha nahi hai div me to next me item chle jayenge */
+   
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin
+    ;
+}
+.box{
+    background-color: #5C3E94;
+    height:18vmin ;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow:0 0 1rem  rgba(0,0,0,0.2) ;
+    font-size: 7vmin;
+    font-weight: bolder;
+    color: #EEEEEE;
+}
+#reset_btn{
+   padding: .4rem;
+   border-radius: .4rem;
+   border: none;
+   font-weight: bold;
+   background-color: #5C3E94;
+   color:#CBCBCB;
+}
+#rst-btn{ /*newgane*/
+   padding: .4rem;
+   width:100px;
+   border-radius: .5rem;
+   border: none;
+   font-weight: bold;
+   font-size: small;
+   background-color: #5C3E94;
+   color: #CBCBCB;
+   margin-top: 10px;
+}
+.msg-cont{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 10px;
+    background-color: #CBCBCB;
+    width:250px;
+    height: 40px;
+
+    position: absolute;
+
+   
+}
+#msg{
+    font-size: .9rem;
+    font-weight: bolder;
+}
+.hide{
+    display: none;
+}
+}
